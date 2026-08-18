@@ -183,13 +183,9 @@ Feel free to extend the pipeline by:
 - Implementing advanced chunking strategies
 - Adding query preprocessing/optimization
 
-## 📄 License
-
-[Specify your license here]
-
 ## 📧 Contact
 
-[Your contact information]
+rachit.srivastava000@gmail.com
 
 ---
 
